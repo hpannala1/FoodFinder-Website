@@ -17,7 +17,7 @@ export async function GET(request) {
     Math.max(radiusMiles * 1609.34, 1000),
     40000
   ); // clamp 1km–40km
-
+ss
   const yelpPrice =
     price === '$' ? '1' :
     price === '$$' ? '1,2' :
